@@ -1,0 +1,6 @@
+<footer>
+    copyright &copy; 2024
+</footer>
+</body>
+
+</html>
